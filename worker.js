@@ -13,7 +13,7 @@ export default {
     // Workers 바인딩(env)을 공용 로직에 전달 (process.env 에 의존하지 않음)
     setRuntimeEnv(env);
     if (new URL(request.url).pathname === "/api/env-check") {
-      const names = ["SUPABASE_URL", "SUPABASE_SERVICE_KEY", "ADMIN_PASSWORD", "GH_DISPATCH_TOKEN"];
+      const names = ["SUPABASE_URL", "SUPABASE_SERVICE_KEY", "ADMIN_PASSWORD", "GH_DISPATCH_TOKEN", "NAVER_CLIENT_ID", "NAVER_CLIENT_SECRET", "YT_API_KEY"];
       const out = Object.fromEntries(names.map((n) => [n, typeof env[n] === "string" && env[n].length > 0 ? "설정됨" : "없음"]));
       out.BROWSER = env.BROWSER ? "설정됨" : "없음"; out.colo = request.cf && request.cf.colo || null;
       return new Response(JSON.stringify(out), { headers: { "Content-Type": "application/json" } });
@@ -52,6 +52,15 @@ export default {
       if (colo) payload.note = (payload.note || "") + ` · 데이터센터 ${colo}`;
       const saved = await ingest(payload);
       return new Response(JSON.stringify({ ok: !payload.captureError, id: saved.body && saved.body.id, error: payload.captureError || null, colo, elapsedMs: payload.elapsedMs }), { status: saved.status, headers: { "Content-Type": "application/json" } });
+    }
+    // 인플루언서·협찬 스캔 (네이버 검색 오픈API + YouTube Data API, 공식 API만)
+    if (url.pathname === "/api/influencer-scan") {
+      const h = { authorization: request.headers.get("authorization") || "", cookie: request.headers.get("cookie") || "" };
+      const J = (status, body) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
+      if (!isAuthed(h)) return J(401, { error: "인증이 필요합니다." });
+      let b = {}; try { b = await request.json(); } catch {}
+      try { const { influencerScan } = await import("./lib/influencer.js"); const r = await influencerScan(b.brand); return J(r.status, r.body); }
+      catch (e) { return J(500, { error: String(e && e.message || e) }); }
     }
     const handler = ROUTES[url.pathname.replace(/\/+$/, "")];
     if (handler) {

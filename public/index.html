@@ -140,6 +140,16 @@
   @media (max-width:760px) { .sc-row { grid-template-columns:80px 1fr 28px; } .sc-why { grid-column:1/-1; } }
   .cap-where { display:grid; gap:10px; margin:10px 0 14px; } .cap-where > div { background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:13px; } .cap-where .m { color:var(--muted); font-size:12px; } .cap-where pre { margin:8px 0 6px; }
   #cap-live { margin-top:10px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font-size:12.5px; max-height:260px; overflow:auto; } #cap-live .ok { color:#15803d; } #cap-live .bad { color:#b91c1c; } #cap-live .m { color:var(--muted); }
+  /* 광고 관측 */
+  #ads-obs .obs-h { font-size:15px; margin:26px 0 8px; } #ads-obs .obs-h span { font-weight:400; color:var(--muted); font-size:12px; margin-left:6px; }
+  .serp-kw, .inf-group { background:var(--card); border:1px solid var(--line); border-radius:10px; margin-top:8px; padding:0 12px; } .serp-kw summary, .inf-group summary { cursor:pointer; padding:10px 2px; font-size:13px; } .serp-kw[open], .inf-group[open] { padding-bottom:12px; }
+  .serp-meta, .inf-bar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:12px; margin:2px 0 10px; } .serp-meta label { display:flex; gap:6px; align-items:center; color:var(--muted); } .serp-meta input { width:110px; height:30px; } .serp-meta .m, .inf-bar .m { color:var(--muted); } .inf-bar select, .inf-bar input { height:32px; }
+  .cr-group { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-top:8px; } .cr-head { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:13px; margin-bottom:10px; }
+  .cr-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; }
+  .cr-card { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--bg); display:flex; flex-direction:column; }
+  .cr-thumb { position:relative; aspect-ratio:1/1; background:#e9edf5; display:flex; align-items:center; justify-content:center; } .cr-thumb img { width:100%; height:100%; object-fit:cover; display:block; } .cr-thumb.noimg::after, .cr-thumb:empty::after { content:"이미지 없음"; color:var(--muted); font-size:11px; }
+  .cr-vid { position:absolute; left:6px; top:6px; background:rgba(22,26,36,.75); color:#fff; font-size:10px; padding:1px 6px; border-radius:999px; }
+  .cr-txt { font-size:11.5px; line-height:1.4; padding:8px 9px 2px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; min-height:3.2em; } .cr-meta { font-size:10.5px; color:var(--muted); padding:2px 9px 8px; }
   /* 모션 레이어 */
   .ua { display:inline-block; vertical-align:-3px; margin-right:6px; flex:none; opacity:.9; } .ua svg { display:block; width:100%; height:100%; } .ua svg path { stroke:currentColor; } .ua.on svg { animation:ua-spin 1s linear infinite; } @keyframes ua-spin { to { transform:rotate(360deg); } }
   nav.side .tabs button { display:flex; align-items:center; gap:2px; } nav.side .tabs button .ua { margin-right:6px; }
@@ -348,6 +358,7 @@
 <div id="toast"></div>
 <script src="app.js"></script>
 <script src="adspend.js"></script>
+<script src="adsobs.js"></script>
 <script src="compare.js"></script>
 <script src="analytics.js"></script>
 <script src="home.js"></script>

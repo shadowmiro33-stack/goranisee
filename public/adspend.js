@@ -43,7 +43,7 @@ async function saveAssumptions(values) { await api("/api/captures", { method: "P
 // 경쟁사 목록 = 퍼널 수집 경쟁사 + 관측에 등장한 경쟁사
 function adCompetitors() {
   const s = new Set(ALL.filter((c) => c.stage !== AD_STAGE).map((c) => c.competitor));
-  adRows().forEach((c) => { if (c.data?.type === "keyword_obs") Object.keys(c.data.ranks || {}).forEach((k) => s.add(k)); if (c.data?.type === "creative_obs" || c.data?.type === "brand_obs") s.add(c.data.competitor_name); });
+  adRows().forEach((c) => { if (c.data?.type === "keyword_obs") Object.keys(c.data.ranks || {}).forEach((k) => s.add(k)); if (c.data?.type === "creative_obs" || c.data?.type === "brand_obs") s.add(c.data.competitor_name); if (c.data?.type === "advertiser_alias" && c.data.name) s.add(c.data.name); });
   s.delete("_설정"); return [...s].sort();
 }
 function latestTags(comp) {
@@ -53,6 +53,8 @@ function latestTags(comp) {
 function latestKeywordObs() {
   const m = {};
   adRows().filter((c) => c.data?.type === "keyword_obs").forEach((c) => { const k = c.data.keyword; if (!m[k] || new Date(c.data.date) > new Date(m[k].data.date)) m[k] = c; });
+  // 검색 결과 관측(즐겨찾기 버튼의 광고 관측)을 순위로 변환해 합침. 월검색량·CPC가 비어 있으면 붙여넣기로 넣어 둔 값을 이어받음
+  if (typeof serpAsKeywordObs === "function") serpAsKeywordObs().forEach((o) => { const k = o.data.keyword, p = m[k]; if (p && !o.data.volume) o.data.volume = +p.data.volume || 0; if (p && !o.data.cpc) o.data.cpc = p.data.cpc || null; if (!p || o.data.date >= (p.data.date || "")) { if (p && !p.data.fromSerp) o.data.ranks = { ...p.data.ranks, ...o.data.ranks }; m[k] = o; } });
   return Object.values(m);
 }
 function latestObs(type, comp, extra) {

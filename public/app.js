@@ -371,7 +371,7 @@ function renderFlow() {
 function renderAds() {
   const el = $("#tab-ads");
   const rows = ALL.filter((c) => c.data?.adTech);
-  if (!rows.length) { el.innerHTML = `<div class="empty">광고 채널 신호가 있는 수집이 아직 없습니다. 자동 수집(URL로 수집·매일 수집)에서 페이지가 부르는 광고 태그·픽셀을 읽어 채널을 추정합니다. 확장·즐겨찾기 수집본에는 이 정보가 없습니다.</div>`; return; }
+  if (!rows.length) { el.innerHTML = `<div class="empty">사이트 태그로 본 광고 채널 신호는 아직 없습니다. "URL로 수집"으로 경쟁사 페이지를 수집하면 채널 태그가 표시됩니다. 아래 관측(키워드 광고주·소재·협찬)은 태그와 무관하게 쌓입니다.</div>`; return; }
   const comps = [...new Set(rows.map((c) => c.competitor))].sort();
   // 경쟁사별: 최신 수집본들(최근 7일)의 태그 합집합, 첫 발견일·최근 발견일
   const info = {};
@@ -606,7 +606,7 @@ $("#btn-csv").addEventListener("click", () => {
 function render() {
   const rows = filtered();
   $("#stat").textContent = `${rows.length}건 / 전체 ${ALL.length}건`;
-  renderTable(); renderCompare(); renderSite(); renderFlow(); renderAds(); if (typeof renderAdspend === "function") renderAdspend(); if (typeof renderCompareCard === "function") renderCompareCard(); renderCaptureQueue(); renderTimeline(); if (typeof renderHome === "function") renderHome(); $("#prompt").value = buildPrompt();
+  renderTable(); renderCompare(); renderSite(); renderFlow(); renderAds(); if (typeof renderAdsObs === "function") renderAdsObs(); if (typeof renderAdspend === "function") renderAdspend(); if (typeof renderCompareCard === "function") renderCompareCard(); renderCaptureQueue(); renderTimeline(); if (typeof renderHome === "function") renderHome(); $("#prompt").value = buildPrompt();
   if (CAP_Q.some((q) => !q.error && !ALL.find((c) => c.id === q.id || c.id.startsWith(q.id + "-")) && Date.now() - q.at < 600000)) startCapPoll();
 }
 document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
