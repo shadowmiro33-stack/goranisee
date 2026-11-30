@@ -1,0 +1,486 @@
+{
+  "site": "adhoc-제트카",
+  "siteName": "제트카",
+  "stage": "list",
+  "url": "https://www.jetcar.co.kr/sub0201",
+  "capturedAt": "2026-11-30T15:38:42.880+09:00",
+  "ok": true,
+  "httpStatus": null,
+  "flow": {
+    "step": 2,
+    "tapsFromHome": 1,
+    "via": {
+      "from": "home",
+      "text": "신차장기렌트",
+      "kind": "href",
+      "href": "https://www.jetcar.co.kr/sub0201",
+      "fixed": true,
+      "pos": {
+        "x": 0.5,
+        "y": -0.109,
+        "w": 700,
+        "h": 98
+      },
+      "candidates": 9
+    },
+    "loginWall": false,
+    "id": "mx2wc197eppr",
+    "nextNotFound": "detail"
+  },
+  "finalUrl": "https://www.jetcar.co.kr/sub0201",
+  "settledMs": 1406,
+  "viewport": {
+    "w": 700,
+    "h": 1515,
+    "pageHeight": 10211
+  },
+  "title": "신차장기렌트 1 페이지 | 제트카 - 누구나 비대면 무심사 저신용 장기렌트",
+  "hero": [
+    {
+      "text": "하위분류열기",
+      "fontSize": 27,
+      "y": -0.135,
+      "appeal": []
+    },
+    {
+      "text": "하위분류열기",
+      "fontSize": 27,
+      "y": -0.087,
+      "appeal": []
+    },
+    {
+      "text": "전체메뉴열기",
+      "fontSize": 27,
+      "y": 0,
+      "appeal": []
+    }
+  ],
+  "ctas": [
+    {
+      "text": "회사소개",
+      "pos": {
+        "x": 0.5,
+        "y": -0.13,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [],
+      "href": "https://www.jetcar.co.kr/sub0201#none"
+    },
+    {
+      "text": "신차장기렌트",
+      "pos": {
+        "x": 0.5,
+        "y": -0.12,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [],
+      "href": "https://www.jetcar.co.kr/sub0201"
+    },
+    {
+      "text": "중고장기렌트",
+      "pos": {
+        "x": 0.5,
+        "y": -0.111,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [],
+      "href": "https://www.jetcar.co.kr/sub0301"
+    },
+    {
+      "text": "화물차구독",
+      "pos": {
+        "x": 0.5,
+        "y": -0.101,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [],
+      "href": "https://www.jetcar.co.kr/sub0701"
+    },
+    {
+      "text": "출고후기",
+      "pos": {
+        "x": 0.5,
+        "y": -0.091,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [
+        "trust"
+      ],
+      "href": "https://www.jetcar.co.kr/sub0501"
+    },
+    {
+      "text": "고객센터",
+      "pos": {
+        "x": 0.5,
+        "y": -0.082,
+        "w": 700,
+        "h": 98
+      },
+      "fixed": true,
+      "fullWidth": true,
+      "bg": null,
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 40,
+      "appeal": [],
+      "href": "https://www.jetcar.co.kr/sub0201#none"
+    },
+    {
+      "text": "빠른전화문의",
+      "pos": {
+        "x": 0.265,
+        "y": 0.143,
+        "w": 316,
+        "h": 74
+      },
+      "fixed": true,
+      "fullWidth": false,
+      "bg": "rgb(27, 113, 215)",
+      "color": "rgb(255, 255, 255)",
+      "fontSize": 20,
+      "appeal": [],
+      "href": "tel:1522-3501"
+    },
+    {
+      "text": "카카오톡상담",
+      "pos": {
+        "x": 0.735,
+        "y": 0.143,
+        "w": 316,
+        "h": 74
+      },
+      "fixed": true,
+      "fullWidth": false,
+      "bg": "rgb(250, 225, 0)",
+      "color": "rgb(55, 29, 30)",
+      "fontSize": 20,
+      "appeal": [],
+      "href": "http://pf.kakao.com/_aQmWd/chat"
+    }
+  ],
+  "promo": [
+    {
+      "label": "더 뉴K5(DL3) 2.0 가솔린 프레스티지 베스트 셀렉션",
+      "pos": {
+        "x": 0.27,
+        "y": 0.374,
+        "w": 260,
+        "h": 99
+      },
+      "items": 0,
+      "images": 0,
+      "kind": "reco"
+    },
+    {
+      "label": "(배너)",
+      "pos": {
+        "x": 0.5,
+        "y": 0.038,
+        "w": 644,
+        "h": 392
+      },
+      "items": 1,
+      "images": 1,
+      "kind": "banner"
+    }
+  ],
+  "overlays": [
+    {
+      "trigger": "load+3s",
+      "overlays": [
+        {
+          "kind": "floating",
+          "purpose": "contact",
+          "text": "빠른전화문의 카카오톡상담",
+          "pos": {
+            "x": 0.5,
+            "y": 0.238,
+            "w": 700,
+            "h": 74
+          },
+          "viewportArea": 0.05,
+          "position": "middle"
+        },
+        {
+          "kind": "floating",
+          "purpose": "other",
+          "text": "상단으로",
+          "pos": {
+            "x": 0.921,
+            "y": 0.223,
+            "w": 70,
+            "h": 70
+          },
+          "viewportArea": 0,
+          "position": "middle"
+        }
+      ]
+    },
+    {
+      "trigger": "scroll>30%",
+      "overlays": [
+        {
+          "text": "전체메뉴 회사소개 하위분류열기 신차장기렌트 중고장기렌트 화물차구독 출고후기 고객센터 하위분류열기",
+          "position": "top",
+          "viewportArea": 1
+        }
+      ]
+    },
+    {
+      "trigger": "scroll>60%",
+      "overlays": []
+    },
+    {
+      "trigger": "scroll>100%",
+      "overlays": []
+    }
+  ],
+  "appeals": {
+    "urgency": [],
+    "trust": [
+      "출고후기"
+    ],
+    "price": [
+      "35~60만원",
+      "60~80만원",
+      "80~100만원",
+      "100만원 이상",
+      "월 450,000원 ~",
+      "월 990,000원 ~",
+      "월 510,000원 ~",
+      "월 539,000원 ~",
+      "월 583,000원 ~",
+      "월 451,000원 ~",
+      "월 650,000원 ~",
+      "월 490,000원 ~"
+    ]
+  },
+  "counts": {
+    "links": 175,
+    "images": 82,
+    "buttons": 12
+  },
+  "style": {
+    "palette": [
+      {
+        "color": "#ffffff",
+        "share": 0.406,
+        "saturation": 0
+      },
+      {
+        "color": "#0d68d4",
+        "share": 0.336,
+        "saturation": 0.94
+      },
+      {
+        "color": "#f2f4f6",
+        "share": 0.139,
+        "saturation": 0.02
+      },
+      {
+        "color": "#161a1f",
+        "share": 0.104,
+        "saturation": 0.29
+      },
+      {
+        "color": "#1b71d7",
+        "share": 0.007,
+        "saturation": 0.87
+      },
+      {
+        "color": "#fae100",
+        "share": 0.007,
+        "saturation": 1
+      }
+    ],
+    "brand": [
+      {
+        "color": "#0d68d4",
+        "share": 0.336,
+        "saturation": 0.94
+      },
+      {
+        "color": "#1b71d7",
+        "share": 0.007,
+        "saturation": 0.87
+      },
+      {
+        "color": "#fae100",
+        "share": 0.007,
+        "saturation": 1
+      }
+    ],
+    "fonts": {
+      "body": "Pretendard",
+      "top": [
+        "Pretendard",
+        "JalnanGothic"
+      ],
+      "heading": "JalnanGothic",
+      "baseSize": 27,
+      "headingSize": 40,
+      "boldShare": 0.42
+    },
+    "cta": {
+      "primary": {
+        "text": "빠른전화문의",
+        "bg": "#1b71d7",
+        "color": "#ffffff",
+        "contrast": 4.78,
+        "height": 74,
+        "widthRatio": 0.45,
+        "fixed": true,
+        "fontSize": 20,
+        "saturated": true
+      },
+      "count": 8,
+      "fixedCount": 8,
+      "fullWidthCount": 6,
+      "saturatedCount": 2,
+      "avgHeight": 92,
+      "colors": [
+        "#1b71d7",
+        "#fae100"
+      ]
+    },
+    "fixedViewportShare": 0.05
+  },
+  "screenshot": "2026-11-30_mx2wc197eppr_adhoc-제트카.list.jpg",
+  "forms": {
+    "forms": [
+      {
+        "fields": 1,
+        "required": 1,
+        "types": [
+          "text"
+        ],
+        "labels": [
+          "차량명 또는 차량번호 검색"
+        ],
+        "submit": null,
+        "hasPassword": false
+      }
+    ],
+    "stepIndicator": null,
+    "loginWall": false
+  },
+  "adTech": {
+    "tags": [
+      {
+        "key": "google_ads",
+        "label": "Google 광고 (전환태그)",
+        "channel": "구글 검색/디스플레이/유튜브"
+      },
+      {
+        "key": "ga4",
+        "label": "Google Analytics",
+        "channel": "(분석)"
+      },
+      {
+        "key": "gtm",
+        "label": "Google Tag Manager",
+        "channel": "(태그 관리)"
+      },
+      {
+        "key": "kakao_channel",
+        "label": "카카오톡 채널 버튼",
+        "channel": "(상담 채널)"
+      }
+    ],
+    "ids": {
+      "googleAds": [
+        "AW-743633830"
+      ],
+      "gtm": [
+        "GTM-5DL6PQP"
+      ]
+    },
+    "paidChannels": [
+      "구글 검색/디스플레이/유튜브"
+    ],
+    "thirdPartyHosts": [
+      "www.jetcar.co.kr",
+      "cdn.jsdelivr.net",
+      "fonts.googleapis.com",
+      "www.googletagmanager.com",
+      "www.google.com",
+      "ad.doubleclick.net",
+      "googleads.g.doubleclick.net",
+      "www.googleadservices.com"
+    ]
+  },
+  "viewportKey": "mobile",
+  "device": "모바일",
+  "requestId": "mx2wc197eppr",
+  "flowSummary": {
+    "stagesReached": [
+      "home",
+      "list"
+    ],
+    "reachedInquiry": false,
+    "tapsToInquiry": null,
+    "loginRequired": false,
+    "stoppedAt": "list",
+    "stopReason": "다음 단계(detail) 진입점 미발견",
+    "path": [
+      {
+        "stage": "home",
+        "url": "https://www.jetcar.co.kr/?srsltid=AY6E963VPUTQGBukos6x7ZuCFI-bZLoISGOtgzLgt57ZlmvpMu3gmodz",
+        "via": null,
+        "overlays": 3,
+        "ctas": 12,
+        "urgency": 1,
+        "trust": 4,
+        "price": 12
+      },
+      {
+        "stage": "list",
+        "url": "https://www.jetcar.co.kr/sub0201",
+        "via": {
+          "text": "신차장기렌트",
+          "kind": "href",
+          "fixed": true
+        },
+        "overlays": 3,
+        "ctas": 8,
+        "urgency": 0,
+        "trust": 1,
+        "price": 12
+      }
+    ],
+    "inquiryForm": null
+  },
+  "admin": {
+    "ok": true,
+    "id": "req-mx2wc197eppr-list"
+  }
+}
