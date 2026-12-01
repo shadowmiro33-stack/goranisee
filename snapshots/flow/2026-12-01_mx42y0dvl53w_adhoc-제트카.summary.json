@@ -1,0 +1,38 @@
+{
+  "stagesReached": [
+    "home",
+    "list"
+  ],
+  "reachedInquiry": false,
+  "tapsToInquiry": null,
+  "loginRequired": false,
+  "stoppedAt": "list",
+  "stopReason": "다음 단계(detail) 진입점 미발견",
+  "path": [
+    {
+      "stage": "home",
+      "url": "https://www.jetcar.co.kr/?srsltid=AY6E961aAEvTUlgASyNbuacGDbnnrorF-Q9pVaa_c_BtQv-N8o8Lq-qj",
+      "via": null,
+      "overlays": 3,
+      "ctas": 12,
+      "urgency": 1,
+      "trust": 4,
+      "price": 12
+    },
+    {
+      "stage": "list",
+      "url": "https://www.jetcar.co.kr/sub0201",
+      "via": {
+        "text": "신차장기렌트",
+        "kind": "href",
+        "fixed": true
+      },
+      "overlays": 3,
+      "ctas": 8,
+      "urgency": 0,
+      "trust": 1,
+      "price": 12
+    }
+  ],
+  "inquiryForm": null
+}
